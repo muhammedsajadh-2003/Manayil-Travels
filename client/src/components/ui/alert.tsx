@@ -11,6 +11,8 @@ const alertVariants = cva(
         default: "bg-background text-foreground",
         destructive:
           "border-destructive/50 text-destructive dark:border-destructive [&>svg]:text-destructive",
+        success:
+          "border-green-500/50 text-green-700 bg-green-100 dark:border-green-400 dark:text-green-300 dark:bg-green-900 [&>svg]:text-green-600 dark:[&>svg]:text-green-300",
       },
     },
     defaultVariants: {
@@ -18,6 +20,7 @@ const alertVariants = cva(
     },
   }
 )
+
 
 const Alert = React.forwardRef<
   HTMLDivElement,
